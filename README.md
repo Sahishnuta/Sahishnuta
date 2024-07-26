@@ -7,9 +7,9 @@ I'm Sahishnuta Tosh 👋
 I'm a Data Professional💻 currently looking for full-time or freelancing opportunities!
 </h2> 
 
-I am someone who enjoys connecting the dots: be it ideas from different disciplines, people from different teams, or applications from different industries. My Github profile showcases various Python, PostgreSQL, Machine Learning, Data Analytics, NLP, Computer vision projects that demonstrate my technical abilities and ability to apply data science concepts to real-world problems. I am committed to providing top-notch solutions, from collecting, cleaning, and analyzing data to developing predictive models and producing data visualizations.
+I am someone who enjoys connecting the dots: be it ideas from different disciplines, people from different teams, or applications from different industries. My Github profile showcases various Python, PostgreSQL, Machine Learning, Data Analytics, NLP, and Computer vision projects that demonstrate my technical abilities and ability to apply data science concepts to real-world problems. I am committed to providing top-notch solutions, from collecting, cleaning, and analyzing data to developing predictive models and producing data visualizations.
 
-💬 If you have any project collaboration request, please do not hesitate to reach out to me!
+💬 If you have any project collaboration requests, please do not hesitate to reach out to me!
 
 ## 🔭 I'm currently working on
 
