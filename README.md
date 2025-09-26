@@ -20,9 +20,9 @@ I am someone who enjoys connecting the dots: be it ideas from different discipli
 
 ## 🌱 I'm currently learning
 
-- Cloud Technology - Azure
+- Cloud Technology - Azure, GCP
 - Generative AI / LLM
-- MLOPS
+- MLOps / LLMOps
   
 
 ## 💼 Technical Skills
